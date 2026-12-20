@@ -1,4 +1,5 @@
-HealthMate AI <img width="1280" height="640" alt="banner" src="https://github.com/user-attachments/assets/bf362b2b-4ce7-4be6-b51b-f06b109d1ee1" />
+HealthMate AI <img width="2858" height="1251" alt="banner" src="https://github.com/user-attachments/assets/2538e73f-756f-4861-a7c7-aa4148ee6ad9" />
+
 
 
 # 🩺 HealthMate AI
@@ -31,7 +32,7 @@ Features <img width="1280" height="720" alt="features" src="https://github.com/u
 |  **Urdu Support** | Responses available in Urdu for wider accessibility |
 
 ## How It Works
-Architecture(<img width="1500" height="520" alt="architecture" src="https://github.com/user-attachments/assets/ac99c6e9-6f2f-441b-98f5-9f2f37db7963" />
+Architecture <img width="1500" height="520" alt="architecture" src="https://github.com/user-attachments/assets/ac99c6e9-6f2f-441b-98f5-9f2f37db7963" />
 
 
 
@@ -46,14 +47,6 @@ flowchart LR
     F --> G[Simple, safe answer<br/>+ reminder]
     G --> B
 ```
-
-## App Screenshots
-| Ask | Explain Report | Med Reminders |
-|---|---|---|
-| Ask <img width="801" height="888" alt="1" src="https://github.com/user-attachments/assets/a3f74ff5-aece-4eb0-a00a-0e313e61066f" />
- |  Report <img width="780" height="945" alt="2" src="https://github.com/user-attachments/assets/0ede1398-05aa-4918-8c9b-25c5afe26e30" />
-| Meds <img width="1387" height="1221" alt="4" src="https://github.com/user-attachments/assets/50add95f-0798-487e-8206-0aaca94232ad" />
- |
 
 ##  AI Safety & Guardrails
 - System prompt **forbids diagnosis and dose recommendations**
