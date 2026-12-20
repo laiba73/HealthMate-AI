@@ -1,5 +1,5 @@
-![HealthMate AI](<img width="1280" height="640" alt="banner" src="https://github.com/user-attachments/assets/a1399ae7-5bd9-4246-b38e-a1c67122b9c7" />
-)
+HealthMate AI <img width="1280" height="640" alt="banner" src="https://github.com/user-attachments/assets/bf362b2b-4ce7-4be6-b51b-f06b109d1ee1" />
+
 
 # 🩺 HealthMate AI
 
@@ -19,8 +19,8 @@ In small cities and rural areas, people cannot reach a doctor quickly. As a resu
 HealthMate AI is a simple web app that gives **safe, general health guidance in plain language** (English and Urdu) in seconds. It explains reports, answers questions, and turns doctor's instructions into an easy daily schedule, while never diagnosing or prescribing.
 
 ## Features
-![Features](<img width="1280" height="720" alt="features" src="https://github.com/user-attachments/assets/4fc1127c-0926-4388-aedf-72d1d3c762e0" />
-)
+Features <img width="1280" height="720" alt="features" src="https://github.com/user-attachments/assets/c5a2de27-6a87-4e0e-91c9-bef36fbbe410" />
+
 
 | Feature | What it does |
 |---|---|
