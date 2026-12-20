@@ -6,7 +6,8 @@ from pypdf import PdfReader
 # ---------------- Setup ----------------
 st.set_page_config(page_title="HealthMate AI", page_icon="🩺", layout="centered")
 
-MODEL = "llama-3.3-70b-versatile"
+# Llama 3.3 70B was retired by Groq on 16 Aug 2026. Models are tried in this order.
+MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 DISCLAIMER = ("⚠️ HealthMate AI gives general information only. It is not a substitute for "
               "professional medical advice, diagnosis or treatment. Always consult a doctor or pharmacist.")
 
@@ -54,15 +55,20 @@ def ask_ai(task_prompt, user_text, language, history=None):
     if history:
         messages += history
     messages.append({"role": "user", "content": user_text})
-    try:
-        resp = client.chat.completions.create(
-            model=MODEL, messages=messages, temperature=0.3, max_tokens=1200
-        )
-        return resp.choices[0].message.content
-    except Exception as e:
-        if "rate" in str(e).lower():
-            return "⏳ Too many requests right now. Please wait a minute and try again."
-        return f"❌ Something went wrong while contacting the AI. Please try again.\n\n({e})"
+    last_error = ""
+    for model in MODELS:
+        try:
+            resp = client.chat.completions.create(
+                model=model, messages=messages, temperature=0.3, max_tokens=3000,
+                extra_body={"reasoning_effort": "low"},
+            )
+            return resp.choices[0].message.content or "No answer was returned. Please try again."
+        except Exception as e:
+            last_error = str(e)
+            if "rate" in last_error.lower():
+                return "⏳ Too many requests right now. Please wait a minute and try again."
+            continue  # model unavailable -> try the next one
+    return f"❌ Something went wrong while contacting the AI. Please try again.\n\n({last_error})"
 
 
 def is_emergency(text):
@@ -77,7 +83,7 @@ def show_emergency_warning():
 
 # ---------------- UI ----------------
 st.title("🩺 HealthMate AI")
-st.caption("Simple health guidance powered by Groq (Llama 3.3 70B)")
+st.caption("Simple health guidance powered by Groq (GPT-OSS 120B)")
 st.warning(DISCLAIMER)
 
 language = st.sidebar.radio("Language / زبان", ["English", "Urdu"])
