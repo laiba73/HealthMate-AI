@@ -31,7 +31,8 @@ HealthMate AI is a simple web app that gives **safe, general health guidance in 
 |  **Urdu Support** | Responses available in Urdu for wider accessibility |
 
 ## How It Works
-![Architecture](<img width="1500" height="520" alt="architecture" src="https://github.com/user-attachments/assets/f0313fc8-2daf-4717-8493-e84baa5426f9" />
+![Architecture](<img width="1500" height="520" alt="architecture" src="https://github.com/user-attachments/assets/ac99c6e9-6f2f-441b-98f5-9f2f37db7963" />
+
 )
 
 ```mermaid
