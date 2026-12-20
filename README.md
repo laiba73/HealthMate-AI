@@ -80,7 +80,7 @@ RAG over trusted medical sources (FAISS) · OCR for image reports · more region
 1. Laiba
 2. Hamza Inam Ullah
 3. Sohail Ahmed
-4.Abdul Rasheed
+4. Abdul Rasheed
 
 ---
 >  **Disclaimer:** HealthMate AI provides general information only and is not a substitute for professional medical advice, diagnosis or treatment. In an emergency, call your local emergency number.
